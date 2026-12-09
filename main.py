@@ -8,6 +8,10 @@ Built 2026-12-10 ~03:00 WIB, when SOL traded around $61.50 (Binance
 $61.54 at 2026-12-09 20:00 UTC; 24h range $58.88-$63.27, +~4-5% on the
 day) after the Solana Foundation announced its 62-member Post-Quantum
 Working Group on Dec 9, 2026, with Mastercard, Stripe and Coinbase.
+Price facts re-verified by the parent 2026-12-10 ~03:33 WIB against live
+market data: Binance SOL/USDT $61.20 at 2026-12-09 20:27 UTC, day open
+$60.00, day high $63.27, day low $58.88 — the $64.00 call sits just
+above the day high, a credible breakout level.
 
 Python standard library only. No network, no files read outside the repo.
 The sentence is a fixed constant: the program is deterministic.
